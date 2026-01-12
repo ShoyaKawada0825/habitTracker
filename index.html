@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小さな習慣トラッカー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>小さな習慣トラッカー</h1>
+        
+        <div class="habit-input-section" id="habitInputSection">
+            <input 
+                type="text" 
+                id="habitInput" 
+                placeholder="習慣を入力してください（例：読書、運動、瞑想など）"
+                maxlength="50"
+            >
+            <button class="action-button save-button" id="saveHabitBtn" style="margin-top: 15px;">
+                習慣を保存
+            </button>
+        </div>
+
+        <div class="habit-display-section" id="habitDisplaySection">
+            <div class="habit-name" id="habitName"></div>
+            
+            <div class="streak-counter">
+                <div class="streak-label">連続継続日数</div>
+                <div class="streak-number" id="streakCount">0</div>
+                <div class="streak-label">日</div>
+            </div>
+
+            <button class="action-button" id="doneTodayBtn">
+                今日やった！
+            </button>
+
+            <button class="action-button edit-button" id="editHabitBtn">
+                習慣を変更
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
